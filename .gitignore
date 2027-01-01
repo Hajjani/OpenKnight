@@ -1,0 +1,18 @@
+# Build output
+build/
+dist/
+
+# Local runtime data (datasets, trained models, checkpoints, stats)
+data/
+
+# Locally downloaded engine binaries (Stockfish is GPLv3 software and is not
+# committed; fetch it with scripts/fetch_engine.sh or install it yourself)
+.engines/
+engines/
+
+# Python / editor cruft
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.swp
