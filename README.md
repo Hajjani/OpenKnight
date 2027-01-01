@@ -48,4 +48,12 @@ For more details, read the [OpenKnight Wiki](https://github.com/Hajjani/OpenKnig
 
 ## License
 
-OpenKnight's own source has no license file yet; add one before redistributing. Third-party components keep their own licenses: `nlohmann/json` and `cpp-httplib` are MIT, and Stockfish is GPLv3 and is not bundled in this repository or release packages. See [`docs/LICENSES.md`](docs/LICENSES.md).
+OpenKnight's own source code is released under the [MIT License](LICENSE).
+
+Third-party components keep their own licenses:
+
+- `nlohmann/json` — MIT, see [`third_party/nlohmann/LICENSE.MIT`](third_party/nlohmann/LICENSE.MIT)
+- `cpp-httplib` — MIT, see [`third_party/httplib/LICENSE`](third_party/httplib/LICENSE)
+- Stockfish — GPLv3, not bundled in this repository or release packages
+
+See [`docs/LICENSES.md`](docs/LICENSES.md) for full distribution details.

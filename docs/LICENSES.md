@@ -1,6 +1,6 @@
 # Third-party software and license obligations
 
-OpenKnight's own source files do not include a project license file in this repository. Decide and add one before redistributing the source. The components below have their own terms; this document records them so obligations are not missed.
+OpenKnight's own source code is released under the MIT License; see `LICENSE` in the repository root. Include that license text and copyright notice with source or binary distributions of OpenKnight. The third-party components below have their own terms; this document records them so obligations are not missed.
 
 ## Stockfish — GPLv3 (separate process, not linked)
 

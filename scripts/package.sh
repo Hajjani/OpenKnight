@@ -28,6 +28,7 @@ cp -R "${ROOT}/frontend/." "${STAGE}/frontend/"
 cp -R "${ROOT}/samples/." "${STAGE}/samples/"
 cp -R "${ROOT}/docs/." "${STAGE}/docs/"
 cp "${ROOT}/README.md" "${STAGE}/README.md"
+cp "${ROOT}/LICENSE" "${STAGE}/LICENSE"
 cp "${ROOT}/third_party/nlohmann/LICENSE.MIT" "${STAGE}/licenses/nlohmann-json-LICENSE.MIT"
 cp "${ROOT}/third_party/httplib/LICENSE" "${STAGE}/licenses/cpp-httplib-LICENSE"
 
