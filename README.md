@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="assets/knight.png" alt="OpenKnight logo" width="128" height="128">
 </p>
@@ -223,3 +224,7 @@ Not implemented / known limitations:
 - Downloads stay in server memory for the current run; saving a dataset is a separate confirmed action writing JSON under `<data-dir>/datasets/`.
 - No telemetry, analytics, accounts, or external uploads. The only outbound network requests are to the configured Chess.com public API base URL (default `https://api.chess.com/pub`) via `curl`, and only after consent.
 - To delete data, use the UI/API for datasets/models/checkpoints, or stop the server and remove files under the data folder (`stats.json`, `training_history.json`, `datasets/`, `models/`, `checkpoints/`).
+=======
+# OpenKnight
+A local web app that trains a chess-style model from a player's public Chess.com games and lets you play against that style bot in your browser.
+>>>>>>> 1b7844ba1efaa11331f2a60a1620da4381cdf376
