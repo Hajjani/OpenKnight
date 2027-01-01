@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 <p align="center">
   <img src="assets/knight.png" alt="OpenKnight logo" width="128" height="128">
 </p>
 
-# OpenKnight
+<h1 align="center">OpenKnight</h1>
 
 **OpenKnight is a small local web app that learns a chess player's style from their public games and lets you play against it in your browser.**
 
